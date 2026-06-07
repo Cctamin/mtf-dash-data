@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-05T18:41:04.367414+00:00",
+  "asof_day": "2026-12-04",
+  "close": 45500.0,
+  "sma20": 59935.96,
+  "sma50": 70697.57,
+  "close_vs_sma20_pct": -24.086,
+  "sma20_vs_sma50_pct": -15.222,
+  "days_close_above_sma20": 0,
+  "gap_trend_5d": [
+    -13.6462,
+    -14.106,
+    -14.3976,
+    -14.7888,
+    -15.222
+  ],
+  "label": "bearish",
+  "neutral_type": "n/a",
+  "est_days_to_cross": null
+}
