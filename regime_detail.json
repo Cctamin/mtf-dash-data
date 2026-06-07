@@ -1,0 +1,20 @@
+{
+  "updated_at": "2027-01-01T11:26:38.238567+00:00",
+  "asof_day": "2026-12-31",
+  "close": 49382.95,
+  "sma20": 47389.75,
+  "sma50": 53580.36,
+  "close_vs_sma20_pct": 4.206,
+  "sma20_vs_sma50_pct": -11.554,
+  "days_close_above_sma20": 10,
+  "gap_trend_5d": [
+    -15.219,
+    -14.2702,
+    -13.6284,
+    -12.5835,
+    -11.5539
+  ],
+  "label": "neutral",
+  "neutral_type": "golden_cross_pending",
+  "est_days_to_cross": 12.6
+}
